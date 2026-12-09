@@ -5,7 +5,8 @@
         "stars": 0,
         "forks": 0,
         "language": "Python",
-        "updated_at": "2023-12-17T16:16:03Z"
+        "updated_at": "2023-12-17T16:16:03Z",
+        "url": "https://github.com/nasimnb/django_shop"
     },
     {
         "name": "fastapi-ci-cd-pipeline",
@@ -13,7 +14,8 @@
         "stars": 0,
         "forks": 0,
         "language": "Python",
-        "updated_at": "2026-12-05T14:16:24Z"
+        "updated_at": "2026-12-05T14:16:24Z",
+        "url": "https://github.com/nasimnb/fastapi-ci-cd-pipeline"
     },
     {
         "name": "mysite",
@@ -21,7 +23,8 @@
         "stars": 0,
         "forks": 0,
         "language": "Python",
-        "updated_at": "2026-09-20T13:13:49Z"
+        "updated_at": "2026-09-20T13:13:49Z",
+        "url": "https://github.com/nasimnb/mysite"
     },
     {
         "name": "news_site",
@@ -29,7 +32,8 @@
         "stars": 0,
         "forks": 0,
         "language": "JavaScript",
-        "updated_at": "2022-09-03T13:11:19Z"
+        "updated_at": "2022-09-03T13:11:19Z",
+        "url": "https://github.com/nasimnb/news_site"
     },
     {
         "name": "python_practice",
@@ -37,15 +41,17 @@
         "stars": 0,
         "forks": 0,
         "language": null,
-        "updated_at": "2025-04-05T13:06:51Z"
+        "updated_at": "2025-04-05T13:06:51Z",
+        "url": "https://github.com/nasimnb/python_practice"
     },
     {
         "name": "repo-dashboard",
         "description": null,
         "stars": 0,
         "forks": 0,
-        "language": null,
-        "updated_at": "2026-12-06T15:28:27Z"
+        "language": "Python",
+        "updated_at": "2026-12-09T09:00:07Z",
+        "url": "https://github.com/nasimnb/repo-dashboard"
     },
     {
         "name": "socialNetwork",
@@ -53,6 +59,7 @@
         "stars": 0,
         "forks": 0,
         "language": "Python",
-        "updated_at": "2023-10-09T14:59:37Z"
+        "updated_at": "2023-10-09T14:59:37Z",
+        "url": "https://github.com/nasimnb/socialNetwork"
     }
 ]

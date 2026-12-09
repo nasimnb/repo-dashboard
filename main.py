@@ -35,7 +35,8 @@ else:
             "stars":repo.get("stargazers_count"),
             "forks":repo.get("forks_count"),
             "language":repo.get("language"),
-            "updated_at":repo.get("updated_at")
+            "updated_at":repo.get("updated_at"),
+            "url": repo.get("html_url")
         }
         all_repository.append(repository)
 

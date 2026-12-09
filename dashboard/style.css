@@ -1,0 +1,125 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #24292f;
+}
+
+header {
+    background-color: #24292f;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #c9d1d9;
+}
+
+main {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+#repositories {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.repository-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 14px;
+    border: 1px solid #eaeef2;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.repository-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.1);
+}
+
+.repository-card h2 {
+    margin-bottom: 12px;
+}
+
+.repository-card h2 a {
+    color: #0969da;
+    text-decoration: none;
+}
+
+.repository-card h2 a:hover {
+    text-decoration: underline;
+}
+
+.repository-card p {
+    margin-top: 10px;
+    line-height: 1.7;
+    color: #57606a;
+}
+
+
+#searchInput {
+    width: 100%;
+    max-width: 450px;
+    padding: 14px 18px;
+    margin-bottom: 25px;
+    border: 1px solid #d0d7de;
+    border-radius: 10px;
+    font-size: 16px;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+#searchInput:focus {
+    border-color: #0969da;
+    box-shadow: 0 0 0 3px rgba(9, 105, 218, 0.15);
+}
+
+#searchInput::placeholder {
+    color: #8c959f;
+}
+
+
+@media (max-width: 768px) {
+    main {
+        margin: 25px auto;
+        padding: 0 15px;
+    }
+
+    #repositories {
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        gap: 15px;
+    }
+
+    header {
+        padding: 25px 15px;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+}
+
+@media (max-width: 480px) {
+    #repositories {
+        grid-template-columns: 1fr;
+    }
+
+    #searchInput {
+        max-width: 100%;
+    }
+}
