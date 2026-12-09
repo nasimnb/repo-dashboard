@@ -10,7 +10,7 @@ async function loadRepositories() {
                 ? "../data/repositories.json"
                 : "./data/repositories.json";
 
-            fetch(dataUrl)
+            const response = await fetch(dataUrl);
 
         if (!response.ok) {
             throw new Error("Could not load repositories.");
