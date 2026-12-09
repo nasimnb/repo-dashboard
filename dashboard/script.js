@@ -4,7 +4,13 @@ async function loadRepositories() {
     const searchInput = document.getElementById("searchInput");
 
     try {
-        const response = await fetch("../data/repositories.json");
+        const dataUrl =
+            window.location.hostname === "localhost" ||
+            window.location.hostname === "127.0.0.1"
+                ? "../data/repositories.json"
+                : "./data/repositories.json";
+
+            fetch(dataUrl)
 
         if (!response.ok) {
             throw new Error("Could not load repositories.");
